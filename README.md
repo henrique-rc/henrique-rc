@@ -6,28 +6,32 @@
 &nbsp;
 <img src="https://play.pokemonshowdown.com/sprites/ani/gastly.gif" width="90" alt="Gastly" />
 
-# Henrique Ribeiro
+<h1>Henrique Ribeiro</h1>
 
-### 🌑 `Ghost Trainer` 🌑
+<p><strong>Desenvolvedor de software</strong> · Sistemas de Informação na UFLA</p>
 
 <p>
   <img src="https://img.shields.io/badge/Tipo-Fantasma-705898?style=for-the-badge&labelColor=0d0614&logo=ghost&logoColor=c9b3ff" alt="Tipo Fantasma" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Aurion-estagi%C3%A1rio-1a1025?style=for-the-badge&labelColor=0d0614&color=705898" alt="Aurion" />
+  <img src="https://img.shields.io/badge/Aurion-Est%C3%A1gio-705898?style=for-the-badge&labelColor=0d0614" alt="Estágio na Aurion" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-1a1025?style=for-the-badge&logo=typescript&logoColor=c9b3ff&labelColor=0d0614" alt="TypeScript" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/React-1a1025?style=for-the-badge&logo=react&logoColor=c9b3ff&labelColor=0d0614" alt="React" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Next.js-1a1025?style=for-the-badge&logo=nextdotjs&logoColor=c9b3ff&labelColor=0d0614" alt="Next.js" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Postgres-1a1025?style=for-the-badge&logo=postgresql&logoColor=c9b3ff&labelColor=0d0614" alt="Postgres" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Supabase-1a1025?style=for-the-badge&logo=supabase&logoColor=c9b3ff&labelColor=0d0614" alt="Supabase" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Git-1a1025?style=for-the-badge&logo=git&logoColor=c9b3ff&labelColor=0d0614" alt="Git" />
+  <img src="https://img.shields.io/badge/Python-241934?style=flat-square&logo=python&logoColor=c9b3ff" alt="Python" height="24" />
+  <img src="https://img.shields.io/badge/Java-241934?style=flat-square&logo=openjdk&logoColor=c9b3ff" alt="Java" height="24" />
+  <img src="https://img.shields.io/badge/C-241934?style=flat-square&logo=c&logoColor=c9b3ff" alt="C" height="24" />
+  <img src="https://img.shields.io/badge/C%2B%2B-241934?style=flat-square&logo=cplusplus&logoColor=c9b3ff" alt="C++" height="24" />
+  <img src="https://img.shields.io/badge/JavaScript-241934?style=flat-square&logo=javascript&logoColor=c9b3ff" alt="JavaScript" height="24" />
+  <img src="https://img.shields.io/badge/TypeScript-241934?style=flat-square&logo=typescript&logoColor=c9b3ff" alt="TypeScript" height="24" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React-241934?style=flat-square&logo=react&logoColor=c9b3ff" alt="React" height="24" />
+  <img src="https://img.shields.io/badge/Next.js-241934?style=flat-square&logo=nextdotjs&logoColor=c9b3ff" alt="Next.js" height="24" />
+  <img src="https://img.shields.io/badge/PostgreSQL-241934?style=flat-square&logo=postgresql&logoColor=c9b3ff" alt="PostgreSQL" height="24" />
+  <img src="https://img.shields.io/badge/Supabase-241934?style=flat-square&logo=supabase&logoColor=c9b3ff" alt="Supabase" height="24" />
+  <img src="https://img.shields.io/badge/Git-241934?style=flat-square&logo=git&logoColor=c9b3ff" alt="Git" height="24" />
+  <img src="https://img.shields.io/badge/Linux-241934?style=flat-square&logo=linux&logoColor=c9b3ff" alt="Linux" height="24" />
 </p>
 
 </div>
@@ -36,34 +40,17 @@
 
 <div align="center">
 
-### 🌑 `Pokemon Party` 🌑
+<h3>🌑 <code>Ghost Trainer</code> · Pokémon Party</h3>
 
-<img src="https://play.pokemonshowdown.com/sprites/ani/mimikyu.gif" height="88" alt="Mimikyu" />
+<img src="https://play.pokemonshowdown.com/sprites/ani/mimikyu.gif" height="68" alt="Mimikyu" title="Mimikyu" />
 &nbsp;&nbsp;
-<img src="https://play.pokemonshowdown.com/sprites/ani/marshadow.gif" height="88" alt="Marshadow" />
+<img src="https://play.pokemonshowdown.com/sprites/ani/marshadow.gif" height="68" alt="Marshadow" title="Marshadow" />
 &nbsp;&nbsp;
-<img src="https://play.pokemonshowdown.com/sprites/ani/gengar.gif" height="88" alt="Gengar" />
+<img src="https://play.pokemonshowdown.com/sprites/ani/gengar.gif" height="68" alt="Gengar" title="Gengar" />
+<img src="https://play.pokemonshowdown.com/sprites/ani/ceruledge.gif" height="68" alt="Ceruledge" title="Ceruledge" />
 &nbsp;&nbsp;
-<img src="https://play.pokemonshowdown.com/sprites/ani/ceruledge.gif" height="88" alt="Ceruledge" />
+<img src="https://play.pokemonshowdown.com/sprites/ani/zoroark-hisui.gif" height="68" alt="Hisuian Zoroark" title="Hisuian Zoroark" />
 &nbsp;&nbsp;
-<img src="https://play.pokemonshowdown.com/sprites/ani/zoroark-hisui.gif" height="88" alt="Hisuian Zoroark" />
-&nbsp;&nbsp;
-<img src="https://play.pokemonshowdown.com/sprites/ani/dragapult.gif" height="88" alt="Dragapult" />
-
-<br/><br/>
-
-<sub>
-<code>Mimikyu</code>
-&nbsp;·&nbsp;
-<code>Marshadow</code>
-&nbsp;·&nbsp;
-<code>Gengar</code>
-&nbsp;·&nbsp;
-<code>Ceruledge</code>
-&nbsp;·&nbsp;
-<code>Hisuian Zoroark</code>
-&nbsp;·&nbsp;
-<code>Dragapult</code>
-</sub>
+<img src="https://play.pokemonshowdown.com/sprites/ani/dragapult.gif" height="68" alt="Dragapult" title="Dragapult" />
 
 </div>
